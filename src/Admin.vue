@@ -492,7 +492,7 @@ export default {
             name: websiteName,
             email: `no-reply@${websiteName}`,
             company_name: websiteName,
-            package_type: "10-pages",
+            package_type: "25-pages",
           }),
         })
 
